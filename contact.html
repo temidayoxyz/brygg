@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Brygg</title>
+  <meta name="description" content="Book a brewery tour or ask us about Brygg's beers." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/brygg/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Contact</p>
+        <h1>Tours, tap room,<br />and the occasional question</h1>
+        <p class="lede">Tours run Fridays and Saturdays at noon, in small groups. The tap room is open every day from three.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Brewery</dt>
+                <dd>Sjøgata 12<br />9008 Tromsø<br />Norway</dd>
+              </div>
+              <div class="row">
+                <dt>Tap room</dt>
+                <dd>Open daily from 15:00</dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:hei@brygg-tromso.no">hei@brygg-tromso.no</a></dd>
+              </div>
+              <div class="row">
+                <dt>Tours</dt>
+                <dd>Fri &amp; Sat, 12:00<br />NOK 250 · four samples</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Contact form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">Topic</label>
+              <select id="cf-type">
+                <option value="tour">Book a tour</option>
+                <option value="tap">Tap room question</option>
+                <option value="wholesale">Wholesale</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" placeholder="What can we help with?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Send message</button>
+            <p class="form-note">We reply within one working day.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
