@@ -71,14 +71,6 @@ ul { list-style: none; }
   padding-right: var(--pad);
 }
 
-.kicker {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
-  color: var(--amber);
-  margin-bottom: 1rem;
-}
-
 .lede {
   font-size: 1.02rem;
   color: #B3A99A;
@@ -159,12 +151,12 @@ ul { list-style: none; }
 
 .primary-nav a.nav-cta {
   background: var(--amber);
-  color: var(--paper);
+  color: var(--ink);
   padding: 0.55rem 1.4rem;
 }
 
 .primary-nav a.nav-cta::after { display: none; }
-.primary-nav a.nav-cta:hover { background: var(--amber-deep); }
+.primary-nav a.nav-cta:hover { background: #8A560E; color: var(--paper); }
 
 .menu-btn {
   display: none;
@@ -314,10 +306,10 @@ ul { list-style: none; }
 
 .btn-solid {
   background: var(--amber);
-  color: var(--paper);
+  color: var(--ink);
 }
 
-.btn-solid:hover { background: var(--amber-deep); }
+.btn-solid:hover { background: #8A560E; color: var(--paper); }
 
 .btn-ghost {
   border: 1px solid rgba(232, 224, 208, 0.4);
@@ -336,7 +328,7 @@ ul { list-style: none; }
 /* ── Sections ── */
 
 .section { padding: clamp(4rem, 8vw, 7rem) 0; }
-.section-amber { background: var(--amber); color: var(--paper); }
+.section-amber { background: var(--amber); color: var(--ink); }
 .section-dark { background: var(--ink-deep); }
 .section-stone { background: var(--stone); color: var(--ink); }
 
@@ -468,18 +460,17 @@ ul { list-style: none; }
 
 @media (max-width: 860px) { .tap-grid { grid-template-columns: 1fr; } }
 
-.section-amber .kicker { color: #F3D9A8; }
 
 .tap-copy h2 {
   font-family: var(--display);
   font-weight: 600;
   font-size: clamp(2rem, 4vw, 2.8rem);
   line-height: 1;
-  color: var(--paper);
+  color: var(--ink);
   margin-bottom: 1rem;
 }
 
-.tap-copy .lede { color: #F6E8CC; }
+.tap-copy .lede { color: #33240F; }
 
 .tap-facts {
   display: grid;
@@ -508,6 +499,10 @@ ul { list-style: none; }
   font-size: 0.8rem;
   color: #F6E8CC;
 }
+
+.section-amber .fact-cell { background: transparent; }
+.section-amber .fact-val { color: var(--ink); }
+.section-amber .fact-label { color: #33240F; }
 
 /* ── Brewery ── */
 
@@ -580,7 +575,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.section-stone .kicker { color: #A56714; }
 
 .quote-strip blockquote {
   font-family: var(--display);
@@ -633,7 +627,6 @@ ul { list-style: none; }
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
 
-.band-copy .kicker { color: var(--amber); }
 
 .band-copy h2 {
   font-family: var(--display);
@@ -658,7 +651,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.section-dark .kicker { color: var(--amber); }
 
 .cta-panel h2 {
   font-family: var(--display);
