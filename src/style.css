@@ -961,3 +961,110 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: #948B7C; }
+
+/* ── Homepage hero redesign: tap-list hero (032, homepage only) ── */
+
+body.page-home .hero-taplist {
+  background: var(--ink-deep);
+  min-height: 0;
+  display: block;
+  padding-top: 66px;
+  overflow: visible;
+  isolation: auto;
+}
+
+body.page-home .hero-taplist::after { display: none; }
+
+body.page-home .hero-taplist .hero-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: start;
+  padding-top: clamp(2.75rem, 6vw, 4.5rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+body.page-home .hero-taplist .hero-copy {
+  width: auto;
+  padding-bottom: 0;
+}
+
+body.page-home .hero-taplist .hero-copy h1 { max-width: 12ch; }
+
+body.page-home .tap-list {
+  border-top: 1px solid var(--rule-dark);
+  padding-top: 0.5rem;
+}
+
+body.page-home .tap-row {
+  display: grid;
+  grid-template-columns: 3.4rem minmax(0, 1fr) auto;
+  gap: 0.5rem 1.25rem;
+  align-items: baseline;
+  padding: 1.05rem 0.75rem;
+  margin: 0 -0.75rem;
+  border-bottom: 1px dashed var(--rule-dark);
+  transition: background-color 0.2s var(--ease);
+}
+
+body.page-home .tap-row:hover { background: var(--ink-panel); }
+body.page-home .tap-row:hover .tap-name { color: var(--amber); }
+
+body.page-home .tap-code {
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #CFC5B4;
+}
+
+body.page-home .tap-text { display: grid; gap: 0.2rem; min-width: 0; }
+
+body.page-home .tap-name {
+  font-family: var(--display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  color: var(--paper);
+  transition: color 0.2s var(--ease);
+}
+
+body.page-home .tap-type {
+  font-size: 0.85rem;
+  color: #CFC5B4;
+}
+
+body.page-home .tap-price {
+  font-size: 0.82rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--amber);
+  white-space: nowrap;
+}
+
+body.page-home .tap-note {
+  padding: 1rem 0.75rem 0;
+  margin: 0 -0.75rem;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: #CFC5B4;
+}
+
+body.page-home .hero-band img {
+  width: 100%;
+  height: clamp(250px, 38vh, 390px);
+  object-fit: cover;
+  object-position: 30% 80%;
+  filter: saturate(1.05);
+}
+
+@media (max-width: 900px) {
+  body.page-home .hero-taplist .hero-top { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 520px) {
+  body.page-home .tap-row { grid-template-columns: 3rem minmax(0, 1fr); }
+  body.page-home .tap-price { grid-column: 2; }
+  body.page-home .hero-band img { height: clamp(210px, 32vh, 280px); }
+}

@@ -16,23 +16,57 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="page-home">
   <header class="site-header" id="siteHeader"></header>
 
   <main>
     <!-- 01 Hero -->
-    <section class="hero">
-      <div class="hero-media">
-        <img src="/img/hero-vat.jpg" alt="A vintage copper brewing vat inside an illuminated brewery" width="1400" height="1867" />
-      </div>
-      <div class="hero-copy container">
-        
-        <h1>Brewed under the <em>midnight sun</em></h1>
-        <p class="lede">Craft brewery, Tromsø, Est. 2012. Brygg makes six beers in a warehouse by the harbour. The water comes from the mountain, the barley from the south, and the patience from the polar night.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="./beers.html">The beers</a>
-          <a class="btn btn-ghost" href="#brewery">The brewery</a>
+    <section class="hero hero-taplist">
+      <div class="hero-top container">
+        <div class="hero-copy">
+          <h1>Brewed under the <em>midnight sun</em></h1>
+          <p class="lede">Craft brewery, Tromsø, Est. 2012. Brygg makes six beers in a warehouse by the harbour. The water comes from the mountain, the barley from the south, and the patience from the polar night.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="./beers.html">The beers</a>
+            <a class="btn btn-ghost" href="#brewery">The brewery</a>
+          </div>
         </div>
+        <ul class="tap-list" aria-label="On tap">
+          <li>
+            <a class="tap-row" href="./beers.html">
+              <span class="tap-code">B-01</span>
+              <span class="tap-text">
+                <span class="tap-name">Midnight</span>
+                <span class="tap-type">Pilsner, 4.8%</span>
+              </span>
+              <span class="tap-price">NOK 89, 33 cl</span>
+            </a>
+          </li>
+          <li>
+            <a class="tap-row" href="./beers.html">
+              <span class="tap-code">B-02</span>
+              <span class="tap-text">
+                <span class="tap-name">Polar Night</span>
+                <span class="tap-type">Porter, 6.5%</span>
+              </span>
+              <span class="tap-price">NOK 99, 33 cl</span>
+            </a>
+          </li>
+          <li>
+            <a class="tap-row" href="./beers.html">
+              <span class="tap-code">B-03</span>
+              <span class="tap-text">
+                <span class="tap-name">Nordlys</span>
+                <span class="tap-type">IPA, 6.2%</span>
+              </span>
+              <span class="tap-price">NOK 99, 33 cl</span>
+            </a>
+          </li>
+          <li class="tap-note">Six taps, all our own beer</li>
+        </ul>
+      </div>
+      <div class="hero-band">
+        <img src="/img/hero-vat.jpg" alt="A vintage copper brewing vat inside an illuminated brewery" width="1400" height="1867" />
       </div>
     </section>
 
