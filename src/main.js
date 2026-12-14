@@ -94,7 +94,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Brygg Håndbryggeri AS · Tromsø</span>
+      <span class="footer-copy">© 2026 Brygg Håndbryggeri AS, Tromsø</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/brygg" target="_blank" rel="noopener noreferrer" aria-label="Brygg on GitHub">
         ${GH_ICON} temidayoxyz/brygg
       </a>

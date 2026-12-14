@@ -13,7 +13,7 @@
   --rule: #D4CBB8;
   --rule-dark: #463726;
   --display: 'Oswald', 'Arial Narrow', sans-serif;
-  --sans: 'Manrope', 'Helvetica Neue', sans-serif;
+  --sans: 'Barlow', 'Helvetica Neue', sans-serif;
   --max: 1240px;
   --pad: clamp(1.5rem, 4vw, 3.5rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -72,10 +72,9 @@ ul { list-style: none; }
 }
 
 .kicker {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 1rem;
 }
@@ -118,7 +117,6 @@ ul { list-style: none; }
   font-weight: 600;
   font-size: 1.5rem;
   letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--paper);
 }
 
@@ -140,7 +138,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #B3A99A;
   transition: color 0.2s var(--ease);
   position: relative;
@@ -270,7 +267,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, rgba(20, 15, 10, 0.95) 0%, rgba(20, 15, 10, 0.35) 55%, rgba(20, 15, 10, 0.5) 100%);
+  background: rgba(20,15,10,0.78);
 }
 
 .hero-copy {
@@ -281,7 +278,6 @@ ul { list-style: none; }
 .hero-copy h1 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2.8rem, 8vw, 6rem);
   line-height: 1.0;
   letter-spacing: 0.01em;
@@ -290,9 +286,7 @@ ul { list-style: none; }
 }
 
 .hero-copy h1 em {
-  font-style: normal;
-  color: var(--amber);
-}
+  font-style: italic; font-family: var(--display); }
 
 .hero-copy .lede {
   color: #CFC5B4;
@@ -314,9 +308,8 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.9rem 1.9rem;
-  transition: all 0.2s var(--ease);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-solid {
@@ -344,7 +337,7 @@ ul { list-style: none; }
 
 .section { padding: clamp(4rem, 8vw, 7rem) 0; }
 .section-amber { background: var(--amber); color: var(--paper); }
-.section-dark { background: var(--ink-deep); border-top: 1px solid var(--rule-dark); border-bottom: 1px solid var(--rule-dark); }
+.section-dark { background: var(--ink-deep); }
 .section-stone { background: var(--stone); color: var(--ink); }
 
 .section-head { margin-bottom: clamp(2.5rem, 5vw, 4rem); max-width: 640px; }
@@ -352,7 +345,6 @@ ul { list-style: none; }
 .section-head h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2rem, 4.5vw, 3.2rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -375,7 +367,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--amber);
   border-bottom: 2px solid var(--amber);
   padding-bottom: 2px;
@@ -417,7 +408,7 @@ ul { list-style: none; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s var(--ease);
+  transition: transform 300ms var(--ease);
 }
 
 .beer-card:hover .beer-img img { transform: scale(1.04); }
@@ -428,7 +419,7 @@ ul { list-style: none; }
   left: 0.9rem;
   background: rgba(20, 15, 10, 0.85);
   color: var(--amber);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   padding: 0.35rem 0.7rem;
@@ -437,10 +428,9 @@ ul { list-style: none; }
 .beer-body { padding: 1.4rem; }
 
 .beer-type {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 0.35rem;
 }
@@ -448,7 +438,6 @@ ul { list-style: none; }
 .beer-body h3 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: 1.5rem;
   color: var(--paper);
   margin-bottom: 0.35rem;
@@ -484,7 +473,6 @@ ul { list-style: none; }
 .tap-copy h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2rem, 4vw, 2.8rem);
   line-height: 1;
   color: var(--paper);
@@ -535,7 +523,6 @@ ul { list-style: none; }
 .brew-copy h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2rem, 4vw, 2.8rem);
   line-height: 1;
   color: var(--paper);
@@ -608,7 +595,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #6E6558;
 }
 
@@ -639,7 +625,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to right, rgba(20, 15, 10, 0.94) 0%, rgba(20, 15, 10, 0.55) 60%, rgba(20, 15, 10, 0.3) 100%);
+  background: rgba(20,15,10,0.78);
 }
 
 .band-copy {
@@ -652,7 +638,6 @@ ul { list-style: none; }
 .band-copy h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2.2rem, 5vw, 3.8rem);
   line-height: 1;
   margin-bottom: 1rem;
@@ -678,7 +663,6 @@ ul { list-style: none; }
 .cta-panel h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2.2rem, 4.5vw, 3.4rem);
   line-height: 1;
   color: var(--paper);
@@ -714,7 +698,6 @@ ul { list-style: none; }
 .footer-brand {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: 1.5rem;
   letter-spacing: 0.06em;
   color: var(--paper);
@@ -729,10 +712,9 @@ ul { list-style: none; }
 }
 
 .footer-col h4 {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #948B7C;
   margin-bottom: 1.1rem;
 }
@@ -790,7 +772,7 @@ ul { list-style: none; }
 .rv {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
 .rv.in { opacity: 1; transform: none; }
@@ -803,13 +785,11 @@ ul { list-style: none; }
 
 .page-hero {
   padding: calc(66px + clamp(3rem, 6vw, 5rem)) 0 clamp(2rem, 4vw, 3rem);
-  border-bottom: 1px solid var(--rule-dark);
 }
 
 .page-hero h1 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2.4rem, 6vw, 4.2rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -843,10 +823,9 @@ ul { list-style: none; }
 }
 
 .beer-row .btype {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 0.3rem;
 }
@@ -854,7 +833,6 @@ ul { list-style: none; }
 .beer-row h3 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: 1.4rem;
   color: var(--paper);
   margin-bottom: 0.3rem;
@@ -903,7 +881,6 @@ ul { list-style: none; }
 .brew-page-grid h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(1.9rem, 4vw, 2.8rem);
   line-height: 1;
   color: var(--paper);
@@ -940,10 +917,9 @@ ul { list-style: none; }
 }
 
 .contact-info dt {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: #948B7C;
 }
 
@@ -964,10 +940,9 @@ ul { list-style: none; }
 
 .contact-form label {
   display: block;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: #948B7C;
   margin-bottom: 0.45rem;
 }
@@ -987,7 +962,7 @@ ul { list-style: none; }
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--amber);
 }
 
